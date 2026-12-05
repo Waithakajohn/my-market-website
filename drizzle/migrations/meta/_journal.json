@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794417998596,
+      "tag": "0000_mymarket_store_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794548012784,
+      "tag": "0001_secure_customer_signup_roles",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794548185489,
+      "tag": "0002_scope_storefront_content_and_image_reads",
+      "breakpoints": true
+    }
+  ]
+}
